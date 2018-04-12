@@ -1,6 +1,4 @@
-# Related Links
-
-Course: Write Customizer-Ready WordPress Themes
-Course: The WordPress Theme Customizer
-Tutorial: The WordPress Customizer JavaScript APIs: Getting Started
-Tutorial: A Quick Guide to the WordPress Customizer Interface
+1. Course: Write Customizer-Ready WordPress Themes
+1. Course: The WordPress Theme Customizer
+1. Tutorial: The WordPress Customizer JavaScript APIs: Getting Started
+1. Tutorial: A Quick Guide to the WordPress Customizer Interface
